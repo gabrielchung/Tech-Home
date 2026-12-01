@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "id": "https://github.blog/?p=100505",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "published_at": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100485",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "published_at": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100468",
+      "title": "Art of play in the age of AI",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "published_at": "Wed, 25 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers.</p>\n<p>The post <a href=\"https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/\">Art of play in the age of AI</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=99982",
+      "title": "How to choose the next safe step in application modernization",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "published_at": "Wed, 25 Nov 2026 15:00:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/\">How to choose the next safe step in application modernization</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100438",
+      "title": "These are the gifts developers will actually want",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "published_at": "Tue, 24 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>The developer you're shopping for hasn\u2019t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.</p>\n<p>The post <a href=\"https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/\">These are the gifts developers will actually want</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100161",
+      "title": "The best things in open source are built together",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "published_at": "Thu, 19 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.</p>\n<p>The post <a href=\"https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/\">The best things in open source are built together</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100215",
+      "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "published_at": "Tue, 17 Nov 2026 18:29:29 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.</p>\n<p>The post <a href=\"https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/\">Maintainers don&#8217;t need more AI bug reports. They need fixes.\u00a0</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100309",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "published_at": "Tue, 17 Nov 2026 18:20:40 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.</p>\n<p>The post <a href=\"https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">Building the Agent Host Protocol for sessions that continue across devices</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100130",
+      "title": "GitHub availability report: October 2026",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "published_at": "Fri, 13 Nov 2026 00:20:16 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>In October, we experienced eight incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://github.blog/news-insights/company-news/github-availability-report-october-2026/\">GitHub availability report: October 2026</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/?p=100122",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "published_at": "Thu, 12 Nov 2026 22:54:52 +0000",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "<p>Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/\">Build once, run on any agent: A practical guide to agent skills</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    }
+  ]
+}

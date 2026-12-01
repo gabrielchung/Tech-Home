@@ -1,0 +1,224 @@
+{
+  "articles": [
+    {
+      "id": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+      "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query them with a single API call for cited page numbers and timestamped results. The feature supports hybrid retrieval, metadata filtering, reranking, and multimodal video audio search.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+      "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As demonstrated on the AgentDojo benchmark using a Gemini 2.5 Flash agent, this mechanism reduced attack success rates from 48.7% to 0.9% while maintaining high task utility. Developers can leverage these policies in preview within the Gemini platform via Agent Gateway to secure tool-use workflows.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+      "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Workforce/Workload Identity Federation, managing third-party 3-legged OAuth (3LO) for Federated Connectors through the Keystore, and configuring on-demand per-tool OAuth for custom ADK agents using Vertex AI Agent Engine and GCP Auth Manager.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
+      "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+      "title": "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of synchronizing full models at every step. This approach slashes cross-slice communication volume by over 60\u00d7 and eliminates network stalls, allowing seamless multi-datacenter scaling without degrading model convergence or quality.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
+      "title": "Build full-stack Android apps with Gemini in Google AI Studio",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt\u2014complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio, visual screenshot debugging, and direct publishing to your personal Google Play library.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/",
+      "title": "Accelerating development for massive Git repositories",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Meet Another Build File Service (ABFS), Google's open-source content-addressable filesystem and build cache that cuts Android checkouts to <8s and builds to ~2m.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
+      "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabilities to work, the new Robotics plugin for Google Antigravity transforms the platform into a comprehensive workbench supporting rapid hardware bring-up, MuJoCo simulation, and closed-loop control. Developers can leverage these tools to transition from an unboxed robot arm to a fully functional real-to-sim-to-real application in an afternoon using natural language prompts and day-one support in the google-genai SDKs.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
+      "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstrates how to deploy a sample customer support agent, trigger out-of-scope security findings, and configure proactive alerts using Cloud Monitoring and Security Command Center.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/",
+      "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "AI agent sessions remain active and idle for most of the workday, making traditional one-Pod-per-session allocations inefficient for cluster resources. By using open-source tools like Agent Substrate and AX on GKE, developers can park idle sessions in object storage to release compute resources while maintaining session state. This approach optimizes resource utilization and reduces Kubernetes node costs by up to 40%.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/",
+      "title": "TPU Model Design Considerations and Optimization Guide",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "The newly launched AI-Hypercomputer/tpu-codesign guide provides hardware-grounded design rules to help developers maximize performance on TPUs for LLMs and Mixture-of-Experts (MoE) workloads. Key principles include aligning reduction and output dimensions to 256 for systolic arrays, adopting LatentMoE to compress routed token traffic, and mapping parallel axes directly onto physical links.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/",
+      "title": "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train\u2013Inference Mismatch",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "How we eliminated floating-point train\u2013inference logprob drift for on-policy LLM reinforcement learning across 64 Cloud TPU v5p chips using a generalizable four-part JAX and Pallas recipe in Tunix.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+      "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity blind spot in go test -fuzz.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
+      "title": "How Agent Anomaly Detection scores on benchmarks we didn't write",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Agent Anomaly Detection (AAD) provides asynchronous, low-latency monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag goal hijacks and tool misuse. Tested across five public security benchmarks, AAD successfully caught 87% of harmful instructions carried out by agents without adding runtime latency. Developers can integrate AAD alongside semantic governance and strict tool limits as part of a defense-in-depth strategy to secure agentic applications.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+      "title": "A2UI 1.0: Build delightful, fast, reliable, agentic experiences",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "A2UI 1.0 is an open protocol for generative UI that enables AI agents to render interactive, native screens across web, mobile, and desktop applications. Developers can leverage open-source renderer SDKs\u2014including React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose\u2014alongside agent SDKs for Python, TypeScript, and Dart. The release introduces bidirectional function calls, swappable inference formats, and secure data binding to help teams seamlessly integrate generative UI into their product stacks.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
+      "title": "On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
+      "published_at": "",
+      "fetched_at": "2026-12-01T14:11:53.592059",
+      "tags": [],
+      "summary": "Google AI Edge Gallery now supports on-device, offline Automatic Speech Recognition (ASR) and Text-to-Speech (TTS) capabilities for building developer-friendly voice applications. Developers can leverage ML Kit for optimized Android performance, or use MediaPipe Tasks and LiteRT for cross-platform open-weight model integration. This local pipeline seamlessly pairs lightweight speech models with on-device small language models like Gemini Nano and Gemma 4 to enable real-time streaming transcription and low-latency synthesis.",
+      "notes": ""
+    }
+  ]
+}
