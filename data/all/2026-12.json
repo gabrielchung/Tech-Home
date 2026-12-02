@@ -3431,6 +3431,149 @@
       "tags": [],
       "summary": "<p>Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/\">Build once, run on any agent: A practical guide to agent skills</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+      "published_at": "",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+      "published_at": "",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261202a/",
+      "title": "HomeView Software 27.2.2 (24V560)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261202a/",
+      "published_at": "Wed, 02 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published_at": "Wed, 02 Dec 2026 18:30:34 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "published_at": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "published_at": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/art-of-play-in-the-age-of-ai",
+      "title": "Art of play in the age of AI",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "published_at": "Wed, 25 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here\u2019s what we can learn through that process as developers.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/\">Art of play in the age of AI</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+      "title": "How to choose the next safe step in application modernization",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "published_at": "Wed, 25 Nov 2026 15:00:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/\">How to choose the next safe step in application modernization</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/these-are-the-gifts-developers-will-actually-want",
+      "title": "These are the gifts developers will actually want",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "published_at": "Tue, 24 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>The developer you\u2019re shopping for hasn\u2019t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/\">These are the gifts developers will actually want</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/the-best-things-in-open-source-are-built-together",
+      "title": "The best things in open source are built together",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "published_at": "Thu, 19 Nov 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/\">The best things in open source are built together</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+      "title": "Maintainers don\u2019t need more AI bug reports. They need fixes.",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "published_at": "Tue, 17 Nov 2026 18:29:29 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/\">Maintainers don\u2019t need more AI bug reports. They need fixes.</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "published_at": "Tue, 17 Nov 2026 18:20:40 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.</p>\n<p>The post <a href=\"https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">Building the Agent Host Protocol for sessions that continue across devices</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/github-availability-report-october-2026",
+      "title": "GitHub availability report: October 2026",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "published_at": "Fri, 13 Nov 2026 00:20:16 +0000",
+      "fetched_at": "2026-12-02T20:00:53.183477",
+      "tags": [],
+      "summary": "<p>In October, we experienced eight incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/\">GitHub availability report: October 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }
