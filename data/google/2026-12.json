@@ -263,6 +263,17 @@
       "tags": [],
       "summary": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "published_at": "",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "notes": ""
     }
   ]
 }

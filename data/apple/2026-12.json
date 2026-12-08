@@ -3002,6 +3002,94 @@
       "tags": [],
       "summary": "View downloads",
       "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207h/",
+      "title": "Xcode 27.3 RC (27C47)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207h/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207g/",
+      "title": "iOS 27.3 RC (24C65)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207g/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207f/",
+      "title": "iPadOS 27.3 RC (24C65)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207f/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207e/",
+      "title": "macOS 27.3 RC (26C60)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207e/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207d/",
+      "title": "tvOS 27.3 RC (24K311)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207d/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207c/",
+      "title": "visionOS 27.3 RC (24N310)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207c/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207b/",
+      "title": "watchOS 27.3 RC (24S309)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207b/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207a/",
+      "title": "iPadOS 26.7.4 (23H226)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207a/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-08T09:45:56.131445",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
     }
   ]
 }
