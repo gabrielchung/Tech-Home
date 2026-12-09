@@ -274,6 +274,50 @@
       "tags": [],
       "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "published_at": "",
+      "fetched_at": "2026-12-09T09:34:58.615963",
+      "tags": [],
+      "summary": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4\u20135 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "published_at": "",
+      "fetched_at": "2026-12-09T09:34:58.615963",
+      "tags": [],
+      "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "published_at": "",
+      "fetched_at": "2026-12-09T09:34:58.615963",
+      "tags": [],
+      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns\u2014Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation\u2014allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "published_at": "",
+      "fetched_at": "2026-12-09T09:34:58.615963",
+      "tags": [],
+      "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
+      "notes": ""
     }
   ]
 }
