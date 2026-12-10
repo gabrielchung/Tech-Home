@@ -318,6 +318,28 @@
       "tags": [],
       "summary": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "published_at": "",
+      "fetched_at": "2026-12-10T12:55:39.756154",
+      "tags": [],
+      "summary": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "title": "What's new in TensorFlow 2.22",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "published_at": "",
+      "fetched_at": "2026-12-10T12:55:39.756154",
+      "tags": [],
+      "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "notes": ""
     }
   ]
 }

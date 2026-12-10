@@ -3090,6 +3090,17 @@
       "tags": [],
       "summary": "View downloads",
       "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261207i/",
+      "title": "App Store Connect Update",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261207i/",
+      "published_at": "Mon, 07 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-10T12:55:39.756154",
+      "tags": [],
+      "summary": "View release notes",
+      "notes": ""
     }
   ]
 }
