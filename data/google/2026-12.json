@@ -340,6 +340,17 @@
       "tags": [],
       "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "published_at": "",
+      "fetched_at": "2026-12-11T13:37:47.578924",
+      "tags": [],
+      "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "notes": ""
     }
   ]
 }

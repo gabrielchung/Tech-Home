@@ -3827,6 +3827,39 @@
       "tags": [],
       "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</p>\n<p>The post <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/\">12 years of the GitHub Security Bug Bounty program</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "published_at": "",
+      "fetched_at": "2026-12-11T13:37:47.578924",
+      "tags": [],
+      "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261210a/",
+      "title": "HomeView Software 27.3 (24V669)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261210a/",
+      "published_at": "Thu, 10 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-11T13:37:47.578924",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/update-on-the-may-2026-github-security-incident",
+      "title": "Update on the May 2026 GitHub security incident",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "published_at": "Thu, 10 Dec 2026 22:01:44 +0000",
+      "fetched_at": "2026-12-11T13:37:47.578924",
+      "tags": [],
+      "summary": "<p>We have completed our review of this incident. In this post, we\u2019re sharing the root cause, impact, and what we\u2019re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">Update on the May 2026 GitHub security incident</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }

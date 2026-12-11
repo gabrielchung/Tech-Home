@@ -3101,6 +3101,17 @@
       "tags": [],
       "summary": "View release notes",
       "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261210a/",
+      "title": "HomeView Software 27.3 (24V669)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261210a/",
+      "published_at": "Thu, 10 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-11T13:37:47.578924",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
     }
   ]
 }
