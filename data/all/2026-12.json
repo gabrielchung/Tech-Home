@@ -3860,6 +3860,204 @@
       "tags": [],
       "summary": "<p>We have completed our review of this incident. In this post, we\u2019re sharing the root cause, impact, and what we\u2019re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">Update on the May 2026 GitHub security incident</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "published_at": "",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "published_at": "",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215f/",
+      "title": "iOS 27.4 beta (24D5036h)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215f/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215e/",
+      "title": "iPadOS 27.4 beta (24D5036h)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215e/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215d/",
+      "title": "macOS 27.4 beta (26D5036g)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215d/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215c/",
+      "title": "tvOS 27.4 beta (24K5531f)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215c/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215b/",
+      "title": "visionOS 27.4 beta (24N5531g)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215b/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261215a/",
+      "title": "watchOS 27.4 beta (24S5531e)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261215a/",
+      "published_at": "Tue, 15 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214i/",
+      "title": "App Store Connect Update",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214i/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214h/",
+      "title": "Xcode 27.3 (27C47)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214h/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214g/",
+      "title": "iOS 27.3 (24C69)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214g/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214f/",
+      "title": "iPadOS 27.3 (24C69)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214f/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214e/",
+      "title": "macOS 27.3 (26C62)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214e/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214d/",
+      "title": "tvOS 27.3 (24K312)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214d/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214c/",
+      "title": "visionOS 27.3 (24N311)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214c/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214b/",
+      "title": "watchOS 27.3 (24S310)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214b/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261214a/",
+      "title": "iPadOS 26.7.4 (23H226)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261214a/",
+      "published_at": "Mon, 14 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published_at": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-15T18:15:17.105337",
+      "tags": [],
+      "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }
