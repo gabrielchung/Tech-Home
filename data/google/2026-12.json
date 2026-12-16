@@ -373,6 +373,17 @@
       "tags": [],
       "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "published_at": "",
+      "fetched_at": "2026-12-16T10:57:50.764026",
+      "tags": [],
+      "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+      "notes": ""
     }
   ]
 }

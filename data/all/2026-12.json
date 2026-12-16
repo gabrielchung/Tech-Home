@@ -4058,6 +4058,17 @@
       "tags": [],
       "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "published_at": "",
+      "fetched_at": "2026-12-16T10:57:50.764026",
+      "tags": [],
+      "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+      "notes": ""
     }
   ]
 }
