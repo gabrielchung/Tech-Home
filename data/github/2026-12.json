@@ -329,6 +329,28 @@
       "tags": [],
       "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding custom CodeQL queries to Code Scanning</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://github.blog/highlights-from-git-2-98",
+      "title": "Highlights from Git 2.98",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published_at": "Mon, 21 Dec 2026 17:30:16 +0000",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "<p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/git/highlights-from-git-2-98/\">Highlights from Git 2.98</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/\">These are the Copilot skills GitHub employees use every day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }

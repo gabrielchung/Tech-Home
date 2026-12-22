@@ -4190,6 +4190,171 @@
       "tags": [],
       "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding custom CodeQL queries to Code Scanning</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "title": "Using decision models with A2UI",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "published_at": "",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "notes": ""
+    },
+    {
+      "id": "https://devblogs.microsoft.com/engineering-at-microsoft/?p=1419",
+      "title": "Checkpointing LLM training at 36,000 ranks: what broke and what scaled",
+      "source": "Microsoft Engineering",
+      "url": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/",
+      "published_at": "Thu, 17 Dec 2026 19:32:48 +0000",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "<p>At 36,000 simulated ranks, checkpoint coordination for large-scale LLM training could not finish a save. Here is what broke, how per-rank keys and batched reads fixed it, what we measured from 64 to 36,000 ranks, and what only showed up under real load.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/\">Checkpointing LLM training at 36,000 ranks: what broke and what scaled</a> appeared first on <a href=\"https://devblogs.microsoft.com/engineering-at-microsoft\">Engineering@Microsoft</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221k/",
+      "title": "iOS 27.3.1 (24C101)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221k/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221j/",
+      "title": "iPadOS 27.3.1 (24C101)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221j/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221i/",
+      "title": "macOS 27.3.1 (26C91)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221i/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221h/",
+      "title": "tvOS 27.3.1 (24K330)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221h/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221g/",
+      "title": "visionOS 27.3.1 (24N340)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221g/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221f/",
+      "title": "watchOS 27.3.1 (24S320)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221f/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221e/",
+      "title": "HomeView Software 27.3.1 (24V690)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221e/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221d/",
+      "title": "iPadOS 26.7.5 (23H250)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221d/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221c/",
+      "title": "iOS 18.7.13 (22H401)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221c/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221b/",
+      "title": "iPadOS 18.7.13 (22H401)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221b/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221a/",
+      "title": "iPadOS 17.7.12 (21H472)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221a/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/highlights-from-git-2-98",
+      "title": "Highlights from Git 2.98",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published_at": "Mon, 21 Dec 2026 17:30:16 +0000",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "<p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/git/highlights-from-git-2-98/\">Highlights from Git 2.98</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/\">These are the Copilot skills GitHub employees use every day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }

@@ -3277,6 +3277,127 @@
       "tags": [],
       "summary": "View downloads",
       "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221k/",
+      "title": "iOS 27.3.1 (24C101)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221k/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221j/",
+      "title": "iPadOS 27.3.1 (24C101)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221j/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221i/",
+      "title": "macOS 27.3.1 (26C91)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221i/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221h/",
+      "title": "tvOS 27.3.1 (24K330)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221h/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221g/",
+      "title": "visionOS 27.3.1 (24N340)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221g/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221f/",
+      "title": "watchOS 27.3.1 (24S320)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221f/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221e/",
+      "title": "HomeView Software 27.3.1 (24V690)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221e/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221d/",
+      "title": "iPadOS 26.7.5 (23H250)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221d/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221c/",
+      "title": "iOS 18.7.13 (22H401)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221c/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221b/",
+      "title": "iPadOS 18.7.13 (22H401)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221b/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261221a/",
+      "title": "iPadOS 17.7.12 (21H472)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261221a/",
+      "published_at": "Mon, 21 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "View downloads",
+      "notes": ""
     }
   ]
 }

@@ -472,6 +472,17 @@
       "tags": [],
       "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "title": "Using decision models with A2UI",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "published_at": "",
+      "fetched_at": "2026-12-22T05:30:34.171740",
+      "tags": [],
+      "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "notes": ""
     }
   ]
 }
