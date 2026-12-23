@@ -4355,6 +4355,105 @@
       "tags": [],
       "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/\">These are the Copilot skills GitHub employees use every day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "published_at": "",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip\u2014outperforming colocated setups by +15% to +62% throughput.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "published_at": "",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222f/",
+      "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222f/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222e/",
+      "title": "iPadOS 27.4 beta 1 v2 (24D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222e/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222d/",
+      "title": "macOS 27.4 beta 1 v2 (26D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222d/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222c/",
+      "title": "tvOS 27.4 beta 1 v2 (24K5531l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222c/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222b/",
+      "title": "visionOS 27.4 beta 1 v2 (24N5531k)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222b/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222a/",
+      "title": "watchOS 27.4 beta 1 v2 (24S5531l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222a/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published_at": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "<p>This is a first step toward a self-improving analytics agent.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/\">What if your data analytics agent can learn in between requests?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }

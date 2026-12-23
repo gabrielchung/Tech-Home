@@ -3398,6 +3398,72 @@
       "tags": [],
       "summary": "View downloads",
       "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222f/",
+      "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222f/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222e/",
+      "title": "iPadOS 27.4 beta 1 v2 (24D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222e/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222d/",
+      "title": "macOS 27.4 beta 1 v2 (26D5036l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222d/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222c/",
+      "title": "tvOS 27.4 beta 1 v2 (24K5531l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222c/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222b/",
+      "title": "visionOS 27.4 beta 1 v2 (24N5531k)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222b/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
+    },
+    {
+      "id": "https://developer.apple.com/news/releases/release-20261222a/",
+      "title": "watchOS 27.4 beta 1 v2 (24S5531l)",
+      "source": "Apple Developer News",
+      "url": "https://developer.apple.com/news/releases/release-20261222a/",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 PST",
+      "fetched_at": "2026-12-23T04:44:46.936342",
+      "tags": [],
+      "summary": "View downloadsView release notes",
+      "notes": ""
     }
   ]
 }
