@@ -373,6 +373,17 @@
       "tags": [],
       "summary": "<p>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro\u2026</p>\n<p>The post <a href=\"https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/\">Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "notes": ""
+    },
+    {
+      "id": "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published_at": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "fetched_at": "2026-12-30T04:53:45.049523",
+      "tags": [],
+      "summary": "<p>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.</p>\n<p>The post <a href=\"https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\">Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "notes": ""
     }
   ]
 }
