@@ -1,0 +1,224 @@
+{
+  "articles": [
+    {
+      "id": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip\u2014outperforming colocated setups by +15% to +62% throughput.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "title": "Using decision models with A2UI",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO\u2122. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "title": "What's new in TensorFlow 2.22",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns\u2014Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation\u2014allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+      "notes": ""
+    },
+    {
+      "id": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "source": "Google Developers",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "published_at": "",
+      "fetched_at": "2027-01-01T05:19:23.583333",
+      "tags": [],
+      "summary": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4\u20135 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+      "notes": ""
+    }
+  ]
+}
